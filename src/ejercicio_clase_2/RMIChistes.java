@@ -6,4 +6,6 @@ import java.rmi.RemoteException;
 public interface RMIChistes extends Remote {
 	
 	public String chiste() throws RemoteException;
+	
+	public int numRandom(int start, int end) throws RemoteException;
 }

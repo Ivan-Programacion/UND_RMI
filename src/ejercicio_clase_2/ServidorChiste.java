@@ -18,7 +18,13 @@ public class ServidorChiste implements RMIChistes {
 		Random chisteRandom = new Random();
 		return chistes.get(chisteRandom.nextInt(chistes.size()));
 	}
-	
+
+	@Override
+	public int numRandom(int start, int end) throws RemoteException {
+		Random numero = new Random(start);
+		return numero.nextInt((end + 1));
+	}
+
 	public static void main(String[] args) {
 		Registry reg = null;
 		int puerto = 5555;
